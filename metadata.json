@@ -1,0 +1,6 @@
+{
+  "name": "Kotoba Quest",
+  "description": "An elegant, completely offline Japanese vocabulary learning app featuring progressive units, engaging quizzes, and status/streak tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
